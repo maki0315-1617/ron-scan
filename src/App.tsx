@@ -35,8 +35,8 @@ if (import.meta.env.PROD && 'serviceWorker' in navigator) {
 
 function Brand() {
   return <a href="#top" className="flex min-h-11 min-w-0 items-center gap-3 rounded-lg">
-    <span className="grid size-11 shrink-0 place-items-center overflow-hidden rounded-xl border border-line bg-white">
-      <img src="/ronaisyslog.png" alt="Ron AI Systems ロゴ" className="h-12 max-w-none" onError={(event) => { event.currentTarget.hidden = true; event.currentTarget.nextElementSibling?.removeAttribute('hidden'); }} />
+    <span className="grid size-11 shrink-0 place-items-center rounded-xl border border-line bg-white p-1">
+      <img src="/ron-ai-systems-mark.svg" alt="Ron AI Systems ロゴ" className="h-full w-full object-contain" onError={(event) => { event.currentTarget.hidden = true; event.currentTarget.nextElementSibling?.removeAttribute('hidden'); }} />
       <span hidden className="font-display text-xl font-extrabold text-brand">R</span>
     </span>
     <span className="leading-tight"><span className="block font-display text-xl font-extrabold tracking-tight">Ron Scan<span className="text-brand">.</span></span><span className="mt-1 hidden text-sm text-muted sm:block">Ron AI Systems</span></span>

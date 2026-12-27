@@ -1,5 +1,5 @@
-const CACHE = 'ron-scan-shell-v2';
-const shell = ['/', '/manifest.webmanifest', '/ronaisyslog.png', '/icon-192.png', '/icon-512.png'];
+const CACHE = 'ron-scan-shell-v3';
+const shell = ['/', '/manifest.webmanifest', '/ron-ai-systems-mark.svg', '/icon-192.png', '/icon-512.png'];
 const isAsset = (path) => /^\/assets\/[\w.-]+\.(?:js|css|traineddata-[\w-]+\.gz)$/.test(path);
 
 self.addEventListener('install', (event) => {
