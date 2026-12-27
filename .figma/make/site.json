@@ -1,11 +1,15 @@
 {
-  "title": "PDFスキャン共有",
-  "description": "スマホで書類をスキャンしてPDF化し、暗号化してLINEなどで共有できるほか、FAXの送受信にも対応するアプリです。",
+  "title": "Ron Scan｜書類をスキャンしてPDF作成・OCR",
+  "description": "Ron Scanは、スマホやパソコンで書類や写真をスキャンし、ページを整えてPDFを作成・共有できるアプリです。日本語OCR、パスワード付きPDF、LINE共有に対応。画像やPDFは端末内で処理し、サーバーへはアップロードしません。",
+  "language": "ja",
   "robots": {
-    "index": false
+    "index": true
   },
   "icons": {
     "icon": "/favicon.svg?v=3"
+  },
+  "openGraph": {
+    "image": "https://ron-pdf-scan.vercel.app/favicon.png"
   },
   "accessibility": {
     "addBypassLinks": false,
