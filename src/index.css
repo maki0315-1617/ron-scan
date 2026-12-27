@@ -1,0 +1,49 @@
+@import '@fontsource-variable/manrope';
+@import '@fontsource-variable/noto-sans-jp';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', Meiryo, sans-serif;
+  --font-display: 'Manrope Variable', 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', Meiryo, sans-serif;
+  --color-ink: #22201e;
+  --color-muted: #68625d;
+  --color-line: #eae4df;
+  --color-paper: #f9f7f4;
+  --color-brand: #b72b22;
+  --color-blush: #fbefeb;
+}
+
+@layer base {
+  body { @apply bg-paper font-sans text-ink antialiased; }
+  button:not(:disabled) { cursor: pointer; }
+  :focus-visible { @apply outline-2 outline-offset-4 outline-brand; }
+}
+
+@page ron-scan-flyer {
+  size: A4;
+  margin: 14mm;
+}
+
+@media print {
+  #top:has(> dialog[open][data-print-flyer]) {
+    display: block;
+    min-height: 0;
+    background: white;
+  }
+  #top:has(> dialog[open][data-print-flyer]) > :not(dialog[data-print-flyer]) {
+    display: none !important;
+  }
+  dialog[open][data-print-flyer] {
+    page: ron-scan-flyer;
+    position: static;
+    width: 100%;
+    max-width: none;
+    max-height: none;
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  dialog[data-print-flyer]::backdrop { display: none; }
+  #ron-scan-flyer { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}

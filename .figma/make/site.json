@@ -1,0 +1,11 @@
+{
+  "title": "PDFスキャン共有",
+  "description": "スマホで書類をスキャンしてPDF化し、暗号化してLINEなどで共有できるほか、FAXの送受信にも対応するアプリです。",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
